@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduMate | Your AI Study Assistant</title>
+  <meta name="description" content="EduMate turns your own lecture notes into summaries, practice questions, flashcards and a weekly study plan. Made for Malaysian students.">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo" aria-label="EduMate home">
+        <span class="logo-mark">E</span>
+        <span>EduMate</span>
+      </a>
+
+      <!-- Menu button: only shows on phones -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#why">Why EduMate</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#signup" class="btn btn-small">Sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="pill">AI study assistant for Malaysian students</span>
+          <h1>Study smarter with <span class="highlight">your own notes</span>.</h1>
+          <p class="lead">
+            Upload your lecture notes and EduMate turns them into clear summaries,
+            practice questions, flashcards and a weekly study plan, in minutes instead of hours.
+          </p>
+          <div class="hero-actions">
+            <a href="#signup" class="btn btn-primary">Get Started</a>
+            <a href="#features" class="btn btn-ghost">See features</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>RM9.90</strong><span>per month</span></li>
+            <li><strong>4 tools</strong><span>in one app</span></li>
+            <li><strong>SDG 4</strong><span>Quality Education</span></li>
+          </ul>
+        </div>
+
+        <!-- Simple phone picture made with HTML and CSS (no image file needed) -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <p class="app-hello">Hi, ready to revise? 👋</p>
+              <div class="app-card">
+                <p class="app-label">Summary · Thermodynamics Ch. 3</p>
+                <p class="app-line"></p>
+                <p class="app-line short"></p>
+                <p class="app-line"></p>
+              </div>
+              <div class="app-card flash">
+                <p class="app-label">Flashcard 4 of 20</p>
+                <p class="app-q">What is the First Law of Thermodynamics?</p>
+                <span class="app-tap">Tap to flip</span>
+              </div>
+              <div class="app-card">
+                <p class="app-label">This week's plan</p>
+                <div class="app-days">
+                  <span class="done">M</span><span class="done">T</span><span class="today">W</span><span>T</span><span>F</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. PROBLEM & SOLUTION ============ -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Problem &amp; Solution</span>
+          <h2>Revision shouldn't feel this hard</h2>
+          <p>Many students know the struggle. EduMate is built to fix it.</p>
+        </div>
+
+        <div class="ps-grid">
+          <article class="ps-card reveal">
+            <div class="ps-problem">
+              <span class="tag tag-red">Problem</span>
+              <h3>Too many notes, too little time</h3>
+              <p>Slides and notes pile up every week, and there is never enough time to revise them all.</p>
+            </div>
+            <div class="ps-solution">
+              <span class="tag tag-green">Solution</span>
+              <p>EduMate summarises each set of notes into the key points you need to know.</p>
+            </div>
+          </article>
+
+          <article class="ps-card reveal">
+            <div class="ps-problem">
+              <span class="tag tag-red">Problem</span>
+              <h3>Making revision materials takes hours</h3>
+              <p>Writing flashcards, quizzes and timetables by hand eats up the time meant for studying.</p>
+            </div>
+            <div class="ps-solution">
+              <span class="tag tag-green">Solution</span>
+              <p>EduMate creates practice questions, flashcards and a study plan for you automatically.</p>
+            </div>
+          </article>
+
+          <article class="ps-card reveal">
+            <div class="ps-problem">
+              <span class="tag tag-red">Problem</span>
+              <h3>Private tuition is expensive</h3>
+              <p>Extra help often costs hundreds of ringgit a month, which most students can't afford.</p>
+            </div>
+            <div class="ps-solution">
+              <span class="tag tag-green">Solution</span>
+              <p>EduMate gives step-by-step explanations any time, for only RM9.90 a month.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="audience reveal">
+          <h3>Who EduMate is for</h3>
+          <ul class="chips">
+            <li>University &amp; college students (18–25)</li>
+            <li>1st and 2nd year students</li>
+            <li>SPM &amp; STPM students</li>
+            <li>Lecturers</li>
+            <li>Institutions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. FEATURES ============ -->
+    <section class="section section-tint" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need to revise, in one app</h2>
+          <p>Upload your notes once. EduMate does the rest.</p>
+        </div>
+
+        <ol class="steps reveal">
+          <li><span>1</span>Upload your lecture notes</li>
+          <li><span>2</span>EduMate reads and learns them</li>
+          <li><span>3</span>Revise with ready-made tools</li>
+        </ol>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="icon icon-indigo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+            </div>
+            <h3>Smart summaries</h3>
+            <p>Long chapters become short, clear notes with the main ideas and key terms highlighted.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon icon-teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+            </div>
+            <h3>Practice questions</h3>
+            <p>Test yourself with questions made from your own notes, with step-by-step answers.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon icon-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="16" height="12" rx="2"/><path d="M6 2h14a2 2 0 0 1 2 2v10"/></svg>
+            </div>
+            <h3>Flashcards</h3>
+            <p>Instant flashcard decks to remember definitions, formulas and facts on the go.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon icon-pink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+            </div>
+            <h3>Weekly study plan</h3>
+            <p>A personal timetable that spreads your revision across the week before each test.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. WHY EDUMATE ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why EduMate</span>
+          <h2>Made for how Malaysian students study</h2>
+        </div>
+
+        <div class="usp-grid">
+          <div class="usp reveal">
+            <span class="usp-num">01</span>
+            <h3>Answers from your own notes</h3>
+            <p>EduMate answers using the notes you upload, so it matches what your lecturer taught.</p>
+          </div>
+          <div class="usp reveal">
+            <span class="usp-num">02</span>
+            <h3>Step-by-step explanations</h3>
+            <p>Every answer is broken into simple steps, so you understand it, not just memorise it.</p>
+          </div>
+          <div class="usp reveal">
+            <span class="usp-num">03</span>
+            <h3>Local Malaysian content</h3>
+            <p>Built around Malaysian courses and syllabuses, from SPM and STPM to university.</p>
+          </div>
+          <div class="usp reveal">
+            <span class="usp-num">04</span>
+            <h3>Affordable, no monthly limit</h3>
+            <p>Just RM9.90 a month, with no monthly limit on the core features.</p>
+          </div>
+        </div>
+
+        <div class="table-card reveal">
+          <h3>How we compare</h3>
+          <!-- The wrapper lets the table scroll sideways on small phones -->
+          <div class="table-scroll">
+            <table class="compare">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col" class="col-edumate">EduMate</th>
+                  <th scope="col">ChatGPT Plus</th>
+                  <th scope="col">Quizlet Plus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Monthly price</th>
+                  <td class="col-edumate"><strong>RM9.90</strong></td>
+                  <td>~RM84</td>
+                  <td>~RM33</td>
+                </tr>
+                <tr>
+                  <th scope="row">Learns from your own lecture notes</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="partly">Partly</span></td>
+                  <td><span class="partly">Partly</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Step-by-step explanations</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="yes">Yes</span></td>
+                  <td><span class="partly">Partly</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Malaysian course content</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="no">No</span></td>
+                  <td><span class="no">No</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Auto flashcards &amp; practice questions</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="partly">Partly</span></td>
+                  <td><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Weekly study plan</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="partly">Partly</span></td>
+                  <td><span class="no">No</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Built only for students</th>
+                  <td class="col-edumate"><span class="yes">Yes</span></td>
+                  <td><span class="no">No</span></td>
+                  <td><span class="yes">Yes</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">Competitor prices are approximate and converted to ringgit. They may change.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PRICING ============ -->
+    <section class="section section-tint" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple, student-friendly prices</h2>
+          <p>Less than the price of a meal at the mamak each month.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card popular reveal">
+            <span class="badge">Most popular</span>
+            <h3>Monthly Plan</h3>
+            <p class="price"><span class="currency">RM</span>9.90<span class="per">/month</span></p>
+            <ul class="checklist">
+              <li>Unlimited smart summaries</li>
+              <li>Practice questions with step-by-step answers</li>
+              <li>Flashcards for every subject</li>
+              <li>Personal weekly study plan</li>
+              <li>No monthly limit on core features</li>
+            </ul>
+            <a href="#signup" class="btn btn-primary btn-block">Get Started</a>
+          </article>
+
+          <article class="price-card reveal">
+            <h3>Exam Pack</h3>
+            <p class="price"><span class="currency">RM</span>15<span class="per"> one-time</span></p>
+            <ul class="checklist">
+              <li>Extra exam-style practice sets</li>
+              <li>Timed mock quizzes</li>
+              <li>Final-week revision plan</li>
+              <li>Pay once, no subscription needed</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline btn-block">Get the Exam Pack</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. ABOUT THE TEAM ============ -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About the Team</span>
+          <h2>Meet Group 6</h2>
+          <p>Six UMPSA students who wanted revision to be easier for everyone.</p>
+        </div>
+
+        <div class="team-grid">
+          <div class="member reveal">
+            <div class="avatar">AN</div>
+            <h3>Mohammad Ammar Nuqman Bin Mohammad Noor</h3>
+          </div>
+          <div class="member reveal">
+            <div class="avatar">KB</div>
+            <h3>Kasyful Baqi Bin Abdul Kadir</h3>
+          </div>
+          <div class="member reveal">
+            <div class="avatar">HF</div>
+            <h3>Hasrin Farin Bin Hasim</h3>
+          </div>
+          <div class="member reveal">
+            <div class="avatar">RH</div>
+            <h3>Mohamad Rafiq Hakimi Bin Razali</h3>
+          </div>
+          <div class="member reveal">
+            <div class="avatar">AD</div>
+            <h3>Mohamad Afique Daniel</h3>
+          </div>
+          <div class="member reveal">
+            <div class="avatar">TH</div>
+            <h3>Muhammad Tajul Al Hafiz Bin Tajudin</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTACT / SIGN-UP FORM ============ -->
+    <section class="section section-dark" id="signup">
+      <div class="container signup-grid">
+        <div class="signup-text reveal">
+          <span class="eyebrow eyebrow-light">Sign up</span>
+          <h2>Be the first to try EduMate</h2>
+          <p>Join the early access list or send us a question. We'll get back to you soon.</p>
+          <ul class="checklist checklist-light">
+            <li>Early access before launch</li>
+            <li>Special price for early users</li>
+            <li>Supports SDG 4: Quality Education</li>
+          </ul>
+        </div>
+
+        <!-- This form works only in the browser. No data is sent anywhere. -->
+        <form class="signup-form reveal" id="signupForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Aisyah Binti Ahmad" autocomplete="name" required>
+            <small class="error" data-for="name"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <small class="error" data-for="email"></small>
+          </div>
+
+          <div class="field">
+            <label for="role">I am a…</label>
+            <select id="role" name="role" required>
+              <option value="">Choose one</option>
+              <option>University / college student</option>
+              <option>SPM / STPM student</option>
+              <option>Lecturer</option>
+              <option>Institution</option>
+            </select>
+            <small class="error" data-for="role"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us what you study or ask us anything"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Join EduMate</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+          <p class="form-note">Demo form for a class project. Nothing you type is sent or saved.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 8. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo logo-light">
+          <span class="logo-mark">E</span>
+          <span>EduMate</span>
+        </a>
+        <p>Your AI study assistant. Study smarter with your own notes.</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>Technopreneurship (UGE 2002)</strong></p>
+        <p>Assignment 2: Website Development</p>
+        <p>Section 01S · Group 6 · UMPSA</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> EduMate. A student business idea for a university assignment.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
