@@ -72,6 +72,15 @@ function setError(fieldId, message) {
   input.closest(".field").classList.toggle("invalid", message !== "");
 }
 
+// Clear a box's error as soon as the person fixes it
+["name", "email", "role"].forEach(function (fieldId) {
+  const input = document.getElementById(fieldId);
+  const eventName = input.tagName === "SELECT" ? "change" : "input";
+  input.addEventListener(eventName, function () {
+    setError(fieldId, "");
+  });
+});
+
 form.addEventListener("submit", function (event) {
   event.preventDefault(); // stop the page from reloading
 
