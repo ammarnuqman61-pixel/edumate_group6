@@ -7,19 +7,20 @@
 
 /* ---------- 1. Colours and sizes used everywhere ---------- */
 :root {
-  --primary: #4f46e5;        /* indigo */
-  --primary-dark: #3730a3;
-  --accent: #14b8a6;         /* teal */
-  --text: #1e1b4b;           /* dark navy */
-  --muted: #5b5f7a;
+  /* All colours come from the EduMate logo: navy and teal */
+  --logo-navy: #1d2838;      /* navy of the book and "Edu" */
+  --logo-teal: #119086;      /* teal of the star and "Mate" */
+  --primary: #0e7c73;        /* slightly deeper logo teal, so white button text is easy to read */
+  --primary-dark: #0b625b;   /* button colour when you hover */
+  --accent: var(--logo-teal);
+  --text: var(--logo-navy);
+  --muted: #56606e;          /* grey for smaller text */
   --bg: #ffffff;
-  --tint: #f5f3ff;           /* light lavender background */
-  --border: #e4e2f5;
-  --dark: #17153b;
-  --logo-navy: #1d2838;      /* colours taken from the EduMate logo */
-  --logo-teal: #119086;
+  --tint: #eef6f5;           /* very light teal background */
+  --border: #dce7e6;
+  --dark: var(--logo-navy);  /* dark sign-up section */
   --radius: 16px;
-  --shadow: 0 10px 30px rgba(49, 46, 129, 0.08);
+  --shadow: 0 10px 30px rgba(29, 40, 56, 0.08);
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -68,7 +69,7 @@ a { color: var(--primary); text-decoration: none; }
 .btn-primary {
   background: var(--primary);
   color: #fff;
-  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+  box-shadow: 0 8px 20px rgba(14, 124, 115, 0.3);
 }
 .btn-primary:hover { background: var(--primary-dark); }
 .btn-ghost { color: var(--primary); background: #fff; border-color: var(--border); }
@@ -87,7 +88,7 @@ a { color: var(--primary); text-decoration: none; }
   -webkit-backdrop-filter: blur(10px);
   transition: box-shadow 0.2s ease;
 }
-.site-header.scrolled { box-shadow: 0 2px 16px rgba(30, 27, 75, 0.08); }
+.site-header.scrolled { box-shadow: 0 2px 16px rgba(29, 40, 56, 0.08); }
 
 .nav {
   display: flex;
@@ -154,7 +155,7 @@ a { color: var(--primary); text-decoration: none; }
   padding: 12px 20px 20px;
   list-style: none;
   background: #fff;
-  box-shadow: 0 12px 24px rgba(30, 27, 75, 0.1);
+  box-shadow: 0 12px 24px rgba(29, 40, 56, 0.1);
 }
 .nav-links.open { display: flex; }
 .nav-links a {
@@ -169,8 +170,8 @@ a { color: var(--primary); text-decoration: none; }
 .hero {
   padding: 48px 0 64px;
   background:
-    radial-gradient(circle at 10% 10%, rgba(20, 184, 166, 0.12), transparent 40%),
-    radial-gradient(circle at 90% 20%, rgba(79, 70, 229, 0.15), transparent 45%),
+    radial-gradient(circle at 10% 10%, rgba(17, 144, 134, 0.12), transparent 40%),
+    radial-gradient(circle at 90% 20%, rgba(29, 40, 56, 0.08), transparent 45%),
     var(--bg);
   overflow: hidden;
 }
@@ -216,7 +217,7 @@ a { color: var(--primary); text-decoration: none; }
   padding: 14px;
   border-radius: 40px;
   background: var(--dark);
-  box-shadow: 0 30px 60px rgba(30, 27, 75, 0.25);
+  box-shadow: 0 30px 60px rgba(29, 40, 56, 0.25);
   transform: rotate(-3deg);
 }
 .phone-notch {
@@ -242,12 +243,12 @@ a { color: var(--primary); text-decoration: none; }
   border-radius: 14px;
   padding: 12px;
   margin-bottom: 12px;
-  box-shadow: 0 4px 12px rgba(30, 27, 75, 0.06);
+  box-shadow: 0 4px 12px rgba(29, 40, 56, 0.06);
 }
 .app-label { font-size: 0.7rem; font-weight: 700; color: var(--primary); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.04em; }
 .app-line { height: 8px; border-radius: 4px; background: var(--border); margin-bottom: 6px; }
 .app-line.short { width: 60%; }
-.app-card.flash { background: linear-gradient(135deg, var(--primary), #7c3aed); color: #fff; }
+.app-card.flash { background: linear-gradient(135deg, var(--logo-navy), var(--primary)); color: #fff; }
 .app-card.flash .app-label { color: rgba(255, 255, 255, 0.8); }
 .app-q { font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
 .app-tap { font-size: 0.7rem; opacity: 0.8; }
@@ -263,7 +264,7 @@ a { color: var(--primary); text-decoration: none; }
   font-weight: 700;
 }
 .app-days .done { background: var(--accent); color: #fff; }
-.app-days .today { background: var(--primary); color: #fff; }
+.app-days .today { background: var(--logo-navy); color: #fff; }
 
 /* ---------- 6. Shared section styles ---------- */
 .section { padding: 72px 0; }
@@ -283,7 +284,7 @@ a { color: var(--primary); text-decoration: none; }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.eyebrow-light { color: #a5b4fc; }
+.eyebrow-light { color: #7fd6cc; }
 
 /* ---------- 7. Problem & solution ---------- */
 .ps-grid { display: grid; gap: 20px; }
@@ -379,7 +380,7 @@ a { color: var(--primary); text-decoration: none; }
   border-radius: 14px;
 }
 .icon svg { width: 26px; height: 26px; }
-.icon-indigo { background: #e0e7ff; color: var(--primary); }
+.icon-navy { background: #e3e9f0; color: var(--logo-navy); }
 .icon-teal { background: #ccfbf1; color: #0f766e; }
 .icon-amber { background: #fef3c7; color: #b45309; }
 .icon-pink { background: #fce7f3; color: #be185d; }
@@ -488,7 +489,7 @@ a { color: var(--primary); text-decoration: none; }
   height: 64px;
   margin: 0 auto 14px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background: linear-gradient(135deg, var(--logo-navy), var(--primary));
   color: #fff;
   font-size: 1.2rem;
   font-weight: 800;
@@ -497,7 +498,7 @@ a { color: var(--primary); text-decoration: none; }
 /* ---------- 12. Sign-up form ---------- */
 .signup-grid { display: grid; gap: 40px; align-items: start; }
 .signup-text h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); }
-.signup-text p { color: #c7c9e8; }
+.signup-text p { color: #c5d0d8; }
 
 .signup-form {
   padding: 26px;
@@ -524,7 +525,7 @@ a { color: var(--primary); text-decoration: none; }
 .field textarea:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+  box-shadow: 0 0 0 3px rgba(14, 124, 115, 0.18);
 }
 .field.invalid input,
 .field.invalid select { border-color: #dc2626; }
@@ -540,7 +541,7 @@ a { color: var(--primary); text-decoration: none; }
 .form-note { margin: 12px 0 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
 
 /* ---------- 13. Footer ---------- */
-.site-footer { background: #0f0d2b; color: #c7c9e8; padding: 48px 0 24px; }
+.site-footer { background: #141c29; color: #c5d0d8; padding: 48px 0 24px; }
 .footer-grid { display: grid; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
 .logo-light { color: #fff; margin-bottom: 12px; }
 /* White tile so the navy logo stays visible on the dark footer */
@@ -566,7 +567,7 @@ a { color: var(--primary); text-decoration: none; }
   font-size: 0.85rem;
 }
 .footer-bottom p { margin: 0; }
-.footer-bottom a { color: #a5b4fc; }
+.footer-bottom a { color: #7fd6cc; }
 
 /* ---------- 14. Fade-in animation when scrolling ---------- */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
