@@ -16,6 +16,8 @@
   --tint: #f5f3ff;           /* light lavender background */
   --border: #e4e2f5;
   --dark: #17153b;
+  --logo-navy: #1d2838;      /* colours taken from the EduMate logo */
+  --logo-teal: #119086;
   --radius: 16px;
   --shadow: 0 10px 30px rgba(49, 46, 129, 0.08);
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -102,15 +104,16 @@ a { color: var(--primary); text-decoration: none; }
   font-size: 1.25rem;
   color: var(--text);
 }
-.logo-mark {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: #fff;
-  font-size: 1.1rem;
+/* The logo picture and the two-colour "EduMate" name, matching the logo */
+.logo-icon { width: 40px; height: 40px; object-fit: contain; }
+.wordmark { color: var(--logo-navy); }
+.wordmark .mate { color: var(--logo-teal); }
+
+/* Full logo at the top of the page */
+.hero-logo {
+  width: 130px;
+  height: auto;
+  margin-bottom: 20px;
 }
 
 /* Hamburger menu button (phones only) */
@@ -540,6 +543,18 @@ a { color: var(--primary); text-decoration: none; }
 .site-footer { background: #0f0d2b; color: #c7c9e8; padding: 48px 0 24px; }
 .footer-grid { display: grid; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
 .logo-light { color: #fff; margin-bottom: 12px; }
+/* White tile so the navy logo stays visible on the dark footer */
+.logo-tile {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #fff;
+}
+.logo-tile .logo-icon { width: 36px; height: 36px; }
+.logo-light .wordmark { color: #fff; }
+.logo-light .wordmark .mate { color: #5eead4; }
 .footer-info p { margin: 0 0 4px; }
 .footer-info strong { color: #fff; }
 .footer-bottom {
@@ -594,6 +609,7 @@ a { color: var(--primary); text-decoration: none; }
   .nav-links .btn-small { margin-top: 0; padding: 8px 18px; }
 
   .hero { padding: 80px 0 96px; }
+  .hero-logo { width: 160px; }
   .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
   .section { padding: 96px 0; }
 

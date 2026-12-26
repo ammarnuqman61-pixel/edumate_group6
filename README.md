@@ -14,7 +14,10 @@ Landing page for **EduMate**, an AI study assistant for Malaysian university stu
 | `index.html` | The content and structure of the page (all 8 sections) |
 | `style.css` | Colours, fonts, spacing and the phone/laptop layouts |
 | `script.js` | Phone menu, fade-in effect, sign-up form check, footer year |
-| `favicon.svg` | The small "E" logo shown on the browser tab |
+| `assets/edumate-logo.png` | The full EduMate logo, shown at the top of the page |
+| `assets/edumate-icon.png` | The book-and-star part of the logo, used in the header and footer |
+| `favicon.png` | The logo icon shown on the browser tab |
+| `apple-touch-icon.png` | The logo icon used when someone saves the site to their phone's home screen |
 
 ## Sections
 
